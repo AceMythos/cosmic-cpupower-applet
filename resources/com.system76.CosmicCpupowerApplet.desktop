@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=CPU Power Manager
+Name[en]=CPU Power Manager
+Type=Application
+Exec=cosmic-cpupower-applet
+Terminal=false
+Categories=COSMIC;
+Keywords=COSMIC;Iced;CPU;Power;
+Icon=processor-symbolic
+StartupNotify=true
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+X-OverflowPriority=10
